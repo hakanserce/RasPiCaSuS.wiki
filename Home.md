@@ -5,7 +5,7 @@ To build a catadioptric 360 degree network enabled/smart surveillance camera.
 
 # Preliminary steps
 
-## Experimentation with RasPi and RasPi Camera
+## Live Streaming with Raspberry Pi
 
 * Installed Raspian to Raspberry Pi v3
 * Success on LAN video streaming (using https://github.com/hakanserce/RPi_Cam_Web_Interface)
@@ -26,6 +26,6 @@ To build a catadioptric 360 degree network enabled/smart surveillance camera.
 * **TODO:** MPEG DASH Live Streaming on LAN
 * **TODO:** MPEG DASH Live Streaming via AWS S3
 
-## Experimentation with a convex mirror or highly reflective surface
+## Experimentation with a convex mirror or highly reflective surface (catadioptric element)
 * Finding highly reflective, optical quality convex mirrors is not easy, I will try my chances with a christmas tree ornament first (seems better than many other cheap options as a starter)
 
