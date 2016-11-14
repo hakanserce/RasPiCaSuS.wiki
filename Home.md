@@ -13,6 +13,11 @@ To build a catadioptric 360 degree network enabled/smart surveillance camera.
  * Very easy to setup
  * auto starts
  * web interface (works on mobile devices as well)
+* Compiled and installed ffmpeg (required for the following steps)
+ * Mostly based on https://www.bitpi.co/2015/08/19/how-to-compile-ffmpeg-on-a-raspberry-pi/
+ * Enabled multi-core using `make -j 6` as suggested in a comment
+ * Enabled H/W acceleration using `--enable-omx --enable-omx-rpi` to `./configure` options (usage via `-c:v h264_omx`)
+ * Compilation took 25-30 minutes
 * Success on HLS Live Streaming on LAN (using https://github.com/hakanserce/psips/blob/master/examples/hls.sh)
  * 20-30 seconds latency
 * Success on Youtube Live Streaming (using https://gist.github.com/hakanserce/dae9e1868a11e24dd4e7eab0b21f1fa0#file-youtubelivestreamfromraspi-md)
